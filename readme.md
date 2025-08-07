@@ -8,7 +8,7 @@ A modern, responsive, and feature-rich website template for a business consultin
 
 | Home Page | Services Page | About Page |
 |-----------|---------------|------------|
-| ![Home](./assets/Screenshothome.png) | ![Services](./assets/Screenshotsservice.png) | ![About](./assets/Screenshotabout.png) |
+| ![Home](./assets/Screenshothome.png) | ![Services](./assets/Screenshotservice.png) | ![About](./assets/Screenshotabout.png) |
 
 # Business Consulting Platform
 
